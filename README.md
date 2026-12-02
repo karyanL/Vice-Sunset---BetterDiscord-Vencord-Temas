@@ -12,7 +12,7 @@
 
 ### Opción 1: Descargar archivo
 1. Descarga [**vice-sunset.theme.css**](https://raw.githubusercontent.com/karyanL/Vice-Sunset---BetterDiscord-Vencord-Temas/main/vice-sunset.theme.css) (clic derecho → *Guardar como...*).
-2. Colócalo en tu carpeta de temas (`Ajustes de usuario` → `Temas` → `Abrir carpeta de temas`).
+2. Colócalo en tu carpeta de temas (`Bajas el archivo` → `Copiar` → `Ajustes de usuario` → `Temas` → `Abrir carpeta de temas` → `Pegas`).
 3. Activa `Vice Sunset`.
 
 ### Opción 2: Online Theme (solo Vencord)
